@@ -1,0 +1,16 @@
+77 6F 72 6C 64
+1840
+30 (for both) 
+
+Changing to .exe did not change the bytes in the file
+
+I have 1 disk on my machine
+
+Disk model: APPLE SSD AP0256Q
+Capacity: 251 GB 
+Read and write speed: approximately 3224 MB/s
+
+3 partions 
+- iSCPreboot	524,3 MB	for booting 
+- Macintosh HD	245,11 GB 	contains data and OS
+- Recovery	5,37 GB		backup portion

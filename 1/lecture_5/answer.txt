@@ -1,0 +1,15 @@
+Ip address: 145.118.199.52
+Ip adress found locally: 145.118.199.52
+
+With vpn on: 
+Ip adress: 145.118.199.52
+Ip address found locally: 145.118.199.52
+
+It did not change since I used EDUvpn to connect to leiden university (the same network I was already connected to beforehand)
+
+Since its not in the range my ip address is public
+Gateway (145.118.196.1) also not in the range so also public
+
+The ip address differs 
+
+The google data center resides in Amsterdam 

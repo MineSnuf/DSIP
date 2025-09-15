@@ -1,0 +1,17 @@
+243 active drivers
+3 network drivers
+Located at: 
+Kext: com.apple.iokit.IOUserEthernet
+Location: /System/Library/Extensions/IOUserEthernet.kext
+
+Kext: com.apple.driver.AppleBCMWLANCore
+Location: /System/Library/Extensions/AppleBCMWLANCore.kext
+
+Kext: com.apple.driver.AppleBCMWLANBusInterfacePCIe
+Location: /System/Library/Extensions/AppleBCMWLANBusInterfacePCIe.kext
+
+Percentage of cpu used: 55%
+How many mb of ram: 6700
+
+My browser is located:
+/Applications/Safari.app

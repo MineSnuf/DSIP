@@ -1,0 +1,14 @@
+4
+1) 	CPU model: Apple M1
+	number of cores: 7
+	core speed: 3.2 GHz
+2)	type: LPDDR4
+	capacity: 8 GB
+	manufacturer: Hynix
+3)	the laptop uses unified memory so the 8 GB is split between de CPU and GPU load
+4) 	I have macOS 15.0.1 
+	updated on oct 4, 2024 		#damm that's long ago, im updating it tonight lol
+5)	only one option --> to boot from macintoshHD  
+	booting from a USB is possible 
+6)	display: 2560x1600
+	I cannot change the orientation, but maby you would put your screen in portrait mode to fit a extra monitor on the sides of your desk (or to look at your twitch chat) 
